@@ -1,9 +1,9 @@
 
-<div align="center">
+<div align="left">
 
 ![banner](https://github.com/vijay-rodge/vijay-rodge/blob/main/assets/banner.svg)
 
-<!-- </div>
+</div>
 
 
 <!-- <h1 align="center"> Hi, I'm Vijay Shivaji Rodge </h1>
@@ -25,6 +25,21 @@ My focus: *Bridging the gap between ideas and technology through scalable, user-
 <!-- </p>
 
 </div>  -->
+
+---
+
+<br/>
+
+```rust
+let vijay = Developer {
+    name:     "Vijay Rodge",
+    study:    "B.Tech CSE @ SKNCOE Pune— 3rd Year",
+    focus:    "Software Developer, Tools, MERN Developer",
+    building: ["ML projects", "DSA", "Cloud Computing"],
+};
+```
+
+<br/>
 
 ---
 
@@ -96,7 +111,6 @@ My focus: *Bridging the gap between ideas and technology through scalable, user-
 
 - Git, GitLab, GitHub Fundamentals for Software Developers – Udemy *(Apr 2026)*  
 - JavaScript Master Course From Beginner to Expert Developer – Udemy *(Sep 2025)*  
-- Generative AI Literacy – IT-ITeS SSC NASSCOM *(Nov 2025)*  
 - TCS iON Career Edge - AI Foundation – TCS iON *(Jul 2026)*  
 - Data Structures and Algorithms using Java – infosys springboard *(April 2026)*  
 - Software Engineering and Agile software development – infosys springboard *(Apr 2026)*  
