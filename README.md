@@ -1,5 +1,12 @@
 
-<h1 align="center"> Hi, I'm Vijay Shivaji Rodge </h1>
+<div align="center">
+
+![banner](https://raw.githubusercontent.com/vijay-rodge/vijay-rodge/main/banner.svg)
+
+</div>
+
+
+<!-- <h1 align="center"> Hi, I'm Vijay Shivaji Rodge </h1>
 <h3 align="center"> Computer Engineering Undergraduate | DSA • FullStack (MERN) Developer </h3> 
 
 <div align="left">
@@ -17,7 +24,7 @@ My focus: *Bridging the gap between ideas and technology through scalable, user-
   <a href="https://linkedin.com/in/vijay-rodge" target="_blank">LinkedIn</a> -->
 </p>
 
-</div>
+</div> -->
 
 ---
 
