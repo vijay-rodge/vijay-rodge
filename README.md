@@ -1,9 +1,9 @@
 
 <div align="center">
 
-![banner](https://raw.githubusercontent.com/vijay-rodge/vijay-rodge/main/banner.svg)
+![banner](https://github.com/vijay-rodge/vijay-rodge/blob/main/assets/banner.svg)
 
-</div>
+<!-- </div>
 
 
 <!-- <h1 align="center"> Hi, I'm Vijay Shivaji Rodge </h1>
@@ -22,9 +22,9 @@ My focus: *Bridging the gap between ideas and technology through scalable, user-
   <!-- |&nbsp; -->
   <!-- <a href="https://vijay-rodge.github.io/portfolio/" target="_blank">Portfolio</a> &nbsp;|&nbsp;
   <a href="https://linkedin.com/in/vijay-rodge" target="_blank">LinkedIn</a> -->
-</p>
+<!-- </p>
 
-</div> -->
+</div>  -->
 
 ---
 
